@@ -8,7 +8,9 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "lint": "biome ci .",
+    "format": "biome check --write ."
   },
   "keywords": [
     "algorithms",
@@ -19,10 +21,11 @@
   "author": "Carlos Alberto",
   "license": "MIT",
   "engines": {
-    "node": ">=22.12.0"
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
   },
   "packageManager": "pnpm@11.10.0",
   "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
     "@vitest/coverage-v8": "^5.1.0",
     "typescript": "^7.0.2",
     "vitest": "^5.1.0"
